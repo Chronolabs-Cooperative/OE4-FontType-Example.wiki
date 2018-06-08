@@ -5,8 +5,8 @@ This is the wiki for the *.OE4 Font file format and typals for implementation in
 The following wiki outlines the file type, header and subjective follow through for implementation and development using this font, you can generate one of these font files as a template at:~ http://oe4.snails.email
 ## Font File Typals
 
-Extension: **.oe4**
-Mime-type: **font/text+oe4**
+    Extension: **.oe4**
+    Mime-type: **font/text+oe4**
 
 ## *.OE4 Font File + Breakdown of File headers
 
