@@ -6,4 +6,7 @@ The following wiki outlines the file type, header and subjective follow through 
 
 ## *.OE4 Font File + Breakdown of File headers
 
+The following File: [Univers LT Std.oe4](https://github.com/Chronolabs-Cooperative/OE4-FontType-Example/wiki/Univers-LT-Std.oe4) is an example of a font file we have put in the wiki here for an example of font data, all of the data is json or json compressed in zlib; the following areas outline the fixture as well as validated of the signed font file.
+
+
 
