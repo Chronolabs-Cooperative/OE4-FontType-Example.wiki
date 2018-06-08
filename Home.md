@@ -14,5 +14,7 @@ The following details are true of the font file itself the details for it as fol
 
 The following File: [Univers LT Std.oe4](https://github.com/Chronolabs-Cooperative/OE4-FontType-Example/wiki/Univers-LT-Std.oe4) is an example of a font file we have put in the wiki here for an example of font data, all of the data is json or json compressed in zlib; the following areas outline the fixture as well as validated of the signed font file.
 
+As the headers of the OE4 font type are as follows use [the following file headers guide](https://github.com/Chronolabs-Cooperative/OE4-FontType-Example/wiki/*.OE4-Font-File-Headers) to utilise the font as well as validate it signing as a signature/certified font file.
+
 
 
